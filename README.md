@@ -1,40 +1,28 @@
-<p align="center"><strong>XiYouQuest · Journey to Knowledge</strong></p>
+<a href="assets/xiyouquest-film-20261203.mp4"><img src="assets/xiyouquest-hero-20261203.png" width="100%" alt="XiYouQuest. Learn Mandarin. Follow the quest. Beside the headline, the Journey to the West map: a pixel-art pilgrim at the Prologue and locked stages along an ink-wash route of rivers, mountains and forests."></a>
 
-<h1 align="center">Learn Mandarin.<br>Follow the quest.</h1>
+<p align="center"><b>Mandarin practice with a journey to follow, inspired by <i>Journey to the West</i>.<br>A team project and winner of the HKUST GenAI Hackathon 2026.</b></p>
 
-<p align="center">A story to follow, speaking to practise and companions to meet along the way.</p>
+<p align="center"><a href="assets/xiyouquest-film-20261203.mp4">▶ Watch the 18-second film</a> · <a href="assets/xiyouquest-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/xiyouquest-poster-20261203.png">Poster</a> · <a href="#my-contribution">My contribution</a></p>
 
-<p align="center"><b>Winner · HKUST GenAI Hackathon 2026 · Team project</b></p>
+<p align="center"><a href="assets/xiyouquest-film-20261203.mp4"><img src="assets/xiyouquest-teaser-20261203.gif" width="100%" alt="Six seconds of the film: the journey map, where the camera moves in on the pilgrim waiting at the Prologue."></a></p>
 
-<p align="center"><a href="https://cle-xyq.hkust.edu.hk">Visit XiYouQuest</a> · <a href="https://github.com/baduru11/XiYouQuest-RPG-study-web">Explore the team project</a> · <a href="#my-contribution">My contribution</a><br><sub>The live learning site requires HKUST sign-in. Explore the captured interface below without an account.</sub></p>
+## Give every attempt a reason
 
-<p align="center"><a href="assets/xiyouquest-promo-20261024.mp4"><img src="assets/xiyouquest-promo-20261024.gif" alt="XiYouQuest film played as the game: Sun Wukong, Tang Sanzang and Zhu Bajie speak in the game's dialogue box over the real hub, quests, speaking prompt and stage map, the seven bosses line up, and Wukong faces his dark double before the logo." width="100%"></a></p>
+<img src="assets/xiyouquest-feature-1-20261203.png" width="100%" alt="Every attempt has a reason. The learning hub over a misty mountain landscape: Main Quest, Practice Session, Mock Exam, AI Learning Path and AI Companion Chat.">
 
-<p align="center"><sub>Team project with institutional access. Animated product screenshots, with game art from the project repository. Stages are previewed, not played; no exercise was submitted, no speaking feedback is shown and no learning outcome is claimed.</sub><br><a href="assets/xiyouquest-promo-20261024.mp4">Watch the full film</a> · <a href="assets/xiyouquest-promo-20261024-poster.png">Still frame</a> · <a href="assets/xiyouquest-promo-20261024-manifest.json">Capture details</a></p>
+Pronunciation practice means trying again. XiYouQuest places those attempts inside an adventure, so there is always a new destination ahead and a companion to talk with. The learning hub brings together the story campaign, pronunciation and speaking exercises, mock practice, an AI learning path and companion conversations.
 
-## Give the next attempt a reason
+## See the next destination
 
-Pronunciation practice involves trying again. XiYouQuest places those attempts inside an adventure inspired by *Journey to the West*: a new destination ahead, a companion to talk with and a reason to return to the journey.
+<img src="assets/xiyouquest-feature-2-20261203.png" width="100%" alt="See the next destination. The seven-stage map from the Prologue through 碎调之河, 幻影沙漠, 月影山, 迷雾竹林 and 余音平原 to 西天宫殿, the Western Palace, with Stage 1, The Divine Staff Awakens, selected.">
 
-### Choose how to practise
+The seven-stage map leads through rivers, mountains and forests towards the Western Palace. Locked stages keep the route ahead visible before they open.
 
-<p align="center"><a href="assets/learning-hub-20261022.png"><img src="assets/learning-hub-20261022.png" alt="The XiYouQuest learning hub brings its story campaign and practice routes together." width="100%"></a></p>
+## Meet someone along the way
 
-The learning hub brings together the story campaign, pronunciation and speaking exercises, mock practice, an AI learning path and companion conversations. Start with a focused exercise or follow the story from the same place.
+<img src="assets/xiyouquest-feature-3-20261203.png" width="100%" alt="Meet someone on the way. Choose your companion: Sun Wukong, unlocked as an acquaintance, and Tang Sanzang, Sha Wujing and Zhu Bajie waiting at later stages.">
 
-### See the next destination
-
-<p align="center"><img src="assets/journey-map-20261022.png" alt="Seven stages cross a mountain landscape. The prologue is available; later stages are visibly locked in this starting state." width="100%"></p>
-
-The seven-stage map leads through rivers, mountains and forests towards the Western Palace. Locked stages make the route ahead visible before they become available.
-
-### Meet someone along the way
-
-<p align="center"><img src="assets/companions-20261022.png" alt="Sun Wukong is available at the start. Tang Sanzang, Sha Wujing and Zhu Bajie show the stages needed to unlock them." width="100%"></p>
-
-Begin with Sun Wukong. Later-stage requirements introduce Tang Sanzang, Sha Wujing and Zhu Bajie, connecting companion conversations with progress through the story.
-
-<p align="center"><a href="assets/journey-map-20261022.png"><img src="assets/xiyouquest-figma-01-final-20261023.png" alt="XiYouQuest campaign card with the original seven-stage story map. Select it to inspect the unframed product capture." width="100%"></a></p>
+Begin with Sun Wukong. Later stages introduce Tang Sanzang, Sha Wujing and Zhu Bajie, connecting companion conversations with progress through the story.
 
 ## My contribution
 
@@ -42,22 +30,18 @@ XiYouQuest is a **team project and HKUST GenAI Hackathon 2026 winner**. I contri
 
 One detail shows how those responsibilities meet: a learner needs to hear the reference and replay their own attempt without the two interfering. [My playback contribution](https://github.com/baduru11/XiYouQuest-RPG-study-web/commit/2469cefd609cba3154a87a52138dc824160a5ea4) follows that learning need through recording controls, playback behaviour and regression tests.
 
-The journey gives the practice its setting. The implementation has to make each attempt usable.
-
-## Explore XiYouQuest
-
-- [Open the learning site](https://cle-xyq.hkust.edu.hk) — HKUST sign-in required.
-- [Read the public team repository](https://github.com/baduru11/XiYouQuest-RPG-study-web) — documentation, development history and contributions.
+- [Open the learning site](https://cle-xyq.hkust.edu.hk) (HKUST sign-in required)
+- [Read the public team repository](https://github.com/baduru11/XiYouQuest-RPG-study-web): documentation, development history and contributions
 
 <details>
-<summary>Capture details and learning context</summary>
+<summary>About the film and the pictures</summary>
 
-These production screens were captured on 22 October 2026. Account navigation is excluded. The campaign card was curated in Figma around the original map; select it to inspect that capture.
+The screens are XiYouQuest's production interface, captured on 22 October 2026; the code has not changed since, so they show the current release. Account navigation is excluded. Mock practice does not issue an official PSC result or proficiency certification. The film adds the dark ground, the type, browser frames, rings and camera moves; its sound is synthesized for this film. Rendered 3 December 2026.
 
-The practice catalogue includes pronunciation, reading, prompted speaking and supplementary drills. Mock practice does not issue an official PSC result or proficiency certification. The screens document product states; they do not establish learning outcomes or the accuracy of automated feedback.
+This showcase describes my contributions to a team project and does not represent institutional endorsement.
 
 </details>
 
 ---
 
-[More projects by Hyunjun Kim](https://github.com/EricEremos) · [Get in touch](https://www.linkedin.com/in/ericmos/)
+[More projects by Hyunjun (Eric) Kim](https://github.com/EricEremos) · [Portfolio](https://eric-kim.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/ericmos/)

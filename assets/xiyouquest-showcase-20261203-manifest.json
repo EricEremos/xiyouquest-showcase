@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "XiYouQuest production screens captured 22 Oct 2026 (code unchanged since 30 Sep)",
+ "files": {
+  "xiyouquest-feature-1-20261203.png": {
+   "bytes": 774884,
+   "sha256": "08545b607d6360fe656d42f9dda22a6ac8dda05df5d187c311c6abd5945ce324"
+  },
+  "xiyouquest-feature-2-20261203.png": {
+   "bytes": 623584,
+   "sha256": "4882fc9bc62558726c82bbac1e211bdf29cabb51ad2f02c3fbf3d68a1bd531c1"
+  },
+  "xiyouquest-feature-3-20261203.png": {
+   "bytes": 790263,
+   "sha256": "85c1ab4e898c04df708de69d50fd359909bdacfb70a06ef5bbb112c7c09e9714"
+  },
+  "xiyouquest-film-20261203-9x16.mp4": {
+   "bytes": 9989996,
+   "sha256": "3f26592d7c00b394e2ed9b30a6fd30d60597ee76181c006f62b1328689ab6c16"
+  },
+  "xiyouquest-film-20261203.mp4": {
+   "bytes": 10202232,
+   "sha256": "5caf623f0c66dc70b9210233dd1796fd1b41260a85b5548b017cdfaa086b6a99"
+  },
+  "xiyouquest-hero-20261203.png": {
+   "bytes": 314466,
+   "sha256": "99143d041c71480055359849a77114fffe140ae0439d7cc050712e33e0c19eb1"
+  },
+  "xiyouquest-poster-20261203.png": {
+   "bytes": 709648,
+   "sha256": "3dc611f2fc77bffee0483af705172832408865169af2608b96e635f264281d46"
+  },
+  "xiyouquest-teaser-20261203.gif": {
+   "bytes": 3894974,
+   "sha256": "6bc116d9a695d29dd042b3a687b88543cf7967656a32de7d928e0a578e8cb734"
+  }
+ }
+}
