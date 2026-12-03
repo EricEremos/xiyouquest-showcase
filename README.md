@@ -26,12 +26,11 @@ Begin with Sun Wukong. Later stages introduce Tang Sanzang, Sha Wujing and Zhu B
 
 ## My contribution
 
-XiYouQuest is a **team project and HKUST GenAI Hackathon 2026 winner**. I contribute to planning, interface work, backend implementation and testing.
+XiYouQuest is a **team project and HKUST GenAI Hackathon 2026 winner**. I contribute to planning, interface work, the server side and testing.
 
-One detail shows how those responsibilities meet: a learner needs to hear the reference and replay their own attempt without the two interfering. [My playback contribution](https://github.com/baduru11/XiYouQuest-RPG-study-web/commit/2469cefd609cba3154a87a52138dc824160a5ea4) follows that learning need through recording controls, playback behaviour and regression tests.
+One detail shows how those responsibilities meet: a learner needs to hear the reference and replay their own attempt without the two interfering, so I worked on the recording controls and playback that keep them apart.
 
 - [Open the learning site](https://cle-xyq.hkust.edu.hk) (HKUST sign-in required)
-- [Read the public team repository](https://github.com/baduru11/XiYouQuest-RPG-study-web): documentation, development history and contributions
 
 <details>
 <summary>About the film and the pictures</summary>
