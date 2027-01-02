@@ -2,9 +2,9 @@
 
 ![The XiYouQuest menu over its mountain landscape.](assets/cover-2027-01.jpg)
 
-Our team won HKUST’s 2026 GenAI Hackathon with XiYouQuest. I worked on the learning flow and added playback so Cantonese speakers preparing for the Putonghua Proficiency Test can compare a reference pronunciation with their own attempt.
+When you’re listening for a small difference in pronunciation, even a moment of overlap can hide it. I added playback controls so learners can stop the reference recording and listen to their own attempt, then go back and compare.
 
-The two recordings were easy to confuse. I worked on the controls so a learner can play one, stop it and listen to the other without the recordings talking over each other.
+I worked on the learning flow for Cantonese speakers preparing for the Putonghua Proficiency Test. Our team won HKUST’s 2026 GenAI Hackathon with XiYouQuest.
 
 [Open XiYouQuest with HKUST sign-in](https://cle-xyq.hkust.edu.hk)
 
